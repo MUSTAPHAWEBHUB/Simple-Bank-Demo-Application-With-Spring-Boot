@@ -1,0 +1,21 @@
+{
+  "id": "dd7b7715c5e187f9",
+  "filePath": "c:\\Users\\Mustapha AI\\Desktop\\Learnjava\\bankApplication\\target\\classes\\com\\bank\\BankApplication.class",
+  "timestamp": 1778190310242,
+  "originalContent": "����\u0000\u0000\u0000A\u0000\u001d\u0007\u0000\u0002\u0001\u0000\u0018com/bank/BankApplication\u0007\u0000\u0004\u0001\u0000\u0010java/lang/Object\u0001\u0000\u0006<init>\u0001\u0000\u0003()V\u0001\u0000\u0004Code\n\u0000\u0003\u0000\t\f\u0000\u0005\u0000\u0006\u0001\u0000\u000fLineNumberTable\u0001\u0000\u0012LocalVariableTable\u0001\u0000\u0004this\u0001\u0000\u001aLcom/bank/BankApplication;\u0001\u0000\u0004main\u0001\u0000\u0016([Ljava/lang/String;)V\n\u0000\u0011\u0000\u0013\u0007\u0000\u0012\u0001\u0000*org/springframework/boot/SpringApplication\f\u0000\u0014\u0000\u0015\u0001\u0000\u0003run\u0001\u0000b(Ljava/lang/Class;[Ljava/lang/String;)Lorg/springframework/context/ConfigurableApplicationContext;\u0001\u0000\u0004args\u0001\u0000\u0013[Ljava/lang/String;\u0001\u0000\u0010MethodParameters\u0001\u0000\nSourceFile\u0001\u0000\u0014BankApplication.java\u0001\u0000\u0019RuntimeVisibleAnnotations\u0001\u0000>Lorg/springframework/boot/autoconfigure/SpringBootApplication;\u0000!\u0000\u0001\u0000\u0003\u0000\u0000\u0000\u0000\u0000\u0002\u0000\u0001\u0000\u0005\u0000\u0006\u0000\u0001\u0000\u0007\u0000\u0000\u0000/\u0000\u0001\u0000\u0001\u0000\u0000\u0000\u0005*�\u0000\b�\u0000\u0000\u0000\u0002\u0000\n\u0000\u0000\u0000\u0006\u0000\u0001\u0000\u0000\u0000\u0007\u0000\u000b\u0000\u0000\u0000\f\u0000\u0001\u0000\u0000\u0000\u0005\u0000\f\u0000\r\u0000\u0000\u0000\t\u0000\u000e\u0000\u000f\u0000\u0002\u0000\u0007\u0000\u0000\u00006\u0000\u0002\u0000\u0001\u0000\u0000\u0000\b\u0012\u0001*�\u0000\u0010W�\u0000\u0000\u0000\u0002\u0000\n\u0000\u0000\u0000\n\u0000\u0002\u0000\u0000\u0000\n\u0000\u0007\u0000\u000b\u0000\u000b\u0000\u0000\u0000\f\u0000\u0001\u0000\u0000\u0000\b\u0000\u0016\u0000\u0017\u0000\u0000\u0000\u0018\u0000\u0000\u0000\u0005\u0001\u0000\u0016\u0000\u0000\u0000\u0002\u0000\u0019\u0000\u0000\u0000\u0002\u0000\u001a\u0000\u001b\u0000\u0000\u0000\u0006\u0000\u0001\u0000\u001c\u0000\u0000",
+  "toolName": "auto-backup",
+  "toolInput": {
+    "file_path": "target\\classes\\com\\bank\\BankApplication.class",
+    "trigger": "local-change"
+  },
+  "metadata": {
+    "lineCount": 8,
+    "characterCount": 717,
+    "fileSize": 733,
+    "language": "plaintext",
+    "mimeType": "text/plain",
+    "contentHash": "0bff98f7b6ad80463c5d6334c3dfafcf00b4072509319758fdd483c64b5003ad"
+  },
+  "backupType": "auto-local-change",
+  "checkpointLabel": "File created: BankApplication.class"
+}

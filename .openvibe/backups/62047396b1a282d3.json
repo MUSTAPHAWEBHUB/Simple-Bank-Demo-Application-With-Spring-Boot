@@ -1,0 +1,21 @@
+{
+  "id": "62047396b1a282d3",
+  "filePath": "c:\\Users\\Mustapha AI\\Desktop\\Learnjava\\bankApplication\\target\\test-classes\\com\\bank\\BankApplicationTests.class",
+  "timestamp": 1778190310654,
+  "originalContent": "����\u0000\u0000\u0000A\u0000\u0014\u0007\u0000\u0002\u0001\u0000\u001dcom/bank/BankApplicationTests\u0007\u0000\u0004\u0001\u0000\u0010java/lang/Object\u0001\u0000\u0006<init>\u0001\u0000\u0003()V\u0001\u0000\u0004Code\n\u0000\u0003\u0000\t\f\u0000\u0005\u0000\u0006\u0001\u0000\u000fLineNumberTable\u0001\u0000\u0012LocalVariableTable\u0001\u0000\u0004this\u0001\u0000\u001fLcom/bank/BankApplicationTests;\u0001\u0000\fcontextLoads\u0001\u0000\u0019RuntimeVisibleAnnotations\u0001\u0000\u001cLorg/junit/jupiter/api/Test;\u0001\u0000\nSourceFile\u0001\u0000\u0019BankApplicationTests.java\u0001\u00006Lorg/springframework/boot/test/context/SpringBootTest;\u0000 \u0000\u0001\u0000\u0003\u0000\u0000\u0000\u0000\u0000\u0002\u0000\u0000\u0000\u0005\u0000\u0006\u0000\u0001\u0000\u0007\u0000\u0000\u0000/\u0000\u0001\u0000\u0001\u0000\u0000\u0000\u0005*�\u0000\b�\u0000\u0000\u0000\u0002\u0000\n\u0000\u0000\u0000\u0006\u0000\u0001\u0000\u0000\u0000\u0007\u0000\u000b\u0000\u0000\u0000\f\u0000\u0001\u0000\u0000\u0000\u0005\u0000\f\u0000\r\u0000\u0000\u0000\u0000\u0000\u000e\u0000\u0006\u0000\u0002\u0000\u000f\u0000\u0000\u0000\u0006\u0000\u0001\u0000\u0010\u0000\u0000\u0000\u0007\u0000\u0000\u0000+\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0001�\u0000\u0000\u0000\u0002\u0000\n\u0000\u0000\u0000\u0006\u0000\u0001\u0000\u0000\u0000\u000b\u0000\u000b\u0000\u0000\u0000\f\u0000\u0001\u0000\u0000\u0000\u0001\u0000\f\u0000\r\u0000\u0000\u0000\u0002\u0000\u0011\u0000\u0000\u0000\u0002\u0000\u0012\u0000\u000f\u0000\u0000\u0000\u0006\u0000\u0001\u0000\u0013\u0000\u0000",
+  "toolName": "auto-backup",
+  "toolInput": {
+    "file_path": "target\\test-classes\\com\\bank\\BankApplicationTests.class",
+    "trigger": "local-change"
+  },
+  "metadata": {
+    "lineCount": 5,
+    "characterCount": 515,
+    "fileSize": 529,
+    "language": "plaintext",
+    "mimeType": "text/plain",
+    "contentHash": "c9413c4eb35ba7babf1cbc9384cf861eff0d13f9dce17060c3930d71aa783d2c"
+  },
+  "backupType": "auto-local-change",
+  "checkpointLabel": "File created: BankApplicationTests.class"
+}
