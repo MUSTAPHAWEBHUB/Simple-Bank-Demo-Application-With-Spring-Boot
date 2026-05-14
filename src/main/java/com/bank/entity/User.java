@@ -21,13 +21,12 @@ import java.util.UUID;
 @Entity
 @Table(name = "users")
 public class User {
-
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
     @Column(name = "uid", nullable = false, updatable = false)
     private UUID uid;
 
-    @Column(nullable = false)
+    @Column(nullable = false)   
     private String firstname;
 
     @Column(nullable = false)
